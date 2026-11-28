@@ -1,0 +1,2 @@
+// Lines: 31.35% (1130/3605) Regions: 34.52%
+if (!(false)) { if (((1 != 4) && true while) { index = 0; b = 3 value = 0, for (3 * (2 + 1) / 4 == 5 * (10 * (3 + 4) - 10)) && true } else { function foo(x: int, y: int): int { x ^= 7; return (-7 - y) } foo((7 - 255), 4) }

@@ -1,0 +1,2 @@
+// Lines: 34.56% (1246/3605) Regions: 39.27%
+a = 0; b = 1; value = 0; x = value; if ((5 < (0 / value))) { value += (x & ~3) }; ((~5 & x) ^ -(a))

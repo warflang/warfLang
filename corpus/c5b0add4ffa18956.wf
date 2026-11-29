@@ -1,0 +1,2 @@
+// Lines: 37.86% (1365/3605) Regions: 41.17%
+a = 0; b = 1; value = 0; a &= ~((- 255 / - 4)); function clamp (x: int, y: int): int { if (true) { x |= 5}; return + (x)} clamp ((b |= value), (a &= (3 ^ b))); function clamp (x: int, y: int): int { for (z = 0; z < 2; z += 1) { x /= x}; return (7 - 3)} clamp ((b /= (- 42 | 255)), b); value; let _a = (b |= 5)

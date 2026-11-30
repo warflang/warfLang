@@ -1,0 +1,2 @@
+// Lines: 32.26% (1163/3605) Regions: 35.26%
+a = 1; b = 3; value = 0; for (index = 0; index < 3; index += 1) { value -= (b * 3) }; for (z = 0; z < 1; z += 1) { var a = 255 }; if (!(!(false))) { value |= (a |= 2) } else { c = 0; while (c < 3) { a /= 7; c += 1 } }; ((b | a) ^ (3 / b))

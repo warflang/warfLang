@@ -1,0 +1,2 @@
+// Lines: 22.44% (809/3605) Regions: 25.43%
+a = 0; b = 4; value = 0; let b = ~((= 2; b = 4; value =; i += 1) {; // Skip 2; if (i == 2) {; continue // inline comment after continue; }; acc += i // add current index; }; // Return final value; return acc; }; // Multi-line expressions and variable declarations; let start = 10 // starting offset; var bonu

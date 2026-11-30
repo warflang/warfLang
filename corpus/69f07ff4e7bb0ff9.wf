@@ -1,0 +1,2 @@
+// Lines: 25.13% (906/3605) Regions: 28.70%
+a = 1; return a + b; }; var x = 10; } (count == 2) { continue} total += 10} while (count < 3) return total} computeLoopControl (10)

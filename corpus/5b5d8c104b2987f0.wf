@@ -1,0 +1,2 @@
+// Lines: 12.57% (2686/21375) Regions: 21.95%
+a = 2; b = 3; value = 0; c = 0; while (c < 5) { function bar(x, y) { y = 0; return -(x) } bar(255, (255 / 3)); c += 1 }; 255

@@ -1,0 +1,2 @@
+// Lines: 10.36% (2214/21375) Regions: 18.39%
+{ a = 1; b = 4; value = 0; let c = ((true || false) != (false && false)); let a = false; if (false) { value *= -(2) }; 5 }

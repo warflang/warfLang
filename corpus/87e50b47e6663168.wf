@@ -1,0 +1,2 @@
+// Lines: 23.50% (847/3605) Regions: 26.65%
+if (false) { if (!((false != false))) { if (|= b; index += 1} } else { let z = !(false) }

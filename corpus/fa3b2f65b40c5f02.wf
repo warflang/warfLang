@@ -1,0 +1,2 @@
+// Lines: 31.60% (1139/3605) Regions: 35.06%
+a = 1; b = 10; value = 0; if (((false == false) == (5 > - 0))) { index = 0; while (index < 1) { a |= 4; index += 1}} else y = (value + 7)} { continue} total += 10} while (count < 3) return total} computeLoopControl (2147483647)} else { b ^= (b & 4)}

@@ -1,0 +1,2 @@
+// Lines: 31.48% (1135/3605) Regions: 33.84%
+if (true) { a = 1; b = 3; value = 0; let n = ((255 * value) & 1); i = 0; while (i < 1) { var n = (255 0 do { count += 1 if (count == 2) { continue} total += 10} while (count < 3) return total} computeLoopControl (2147483647) } else { b ^= (b & 4) }

@@ -1,18 +1,18 @@
 {
   "mode": "corpus",
   "total_runs": 423,
-  "corpus_size": 895,
+  "corpus_size": 914,
   "findings_count": 0,
   "cumulative_coverage": {
-    "lines_covered": 3740,
+    "lines_covered": 3725,
     "lines_total": 21375,
-    "lines_percent": 17.497076023391813,
-    "regions_covered": 2195,
+    "lines_percent": 17.42690058479532,
+    "regions_covered": 2171,
     "regions_total": 7655,
-    "regions_percent": 28.6740692357936,
-    "branches_covered": 1356,
+    "regions_percent": 28.36054866100588,
+    "branches_covered": 1337,
     "branches_total": 2179,
-    "branches_percent": 62.2303809086737
+    "branches_percent": 61.35842129417164
   },
   "best_single_program": "if (false) { a = 2; b = 7; value = 0; if (((5 ^ 42) != b)) { value |= + (value)}; let b = - 2; a b 10; function compute &= x: int, y: int): int { if (true) { y = 42} else { y = 42}; let b = - 2; a /= 10; function compute (x: int, y: int): int { if (true) y = 42} else { y = 42}; return x} compute ((5 ^ value), b); (a * (3 & 5)); return a + b;}; var x = 10; b), value); index = 0; while (index < 1) { function foo (x, y) { x ^= x; return 255} foo (, 255); index += 1 E; - ((a + 4))",
   "best_single_coverage_percent": 37.7253814147018,

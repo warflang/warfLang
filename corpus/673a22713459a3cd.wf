@@ -1,0 +1,2 @@
+// Lines: 39.78% (1434/3605) Regions: 41.32%
+if (!(true)) { if (((1 != 4) && true)) { a = 0; b = 3 value = 0, for (index = 0; index < 3; index += 1) { function baz (x: int, y: int): int { x = x; return a + b;}; var x = 10; b), value); index = 0; while (index < 1) { function foo (x, y) { x ^= x; return 255} foo (, 255) count = 0 do { count += 1 if (count == 2) { continue} total += 10} while (count < 3) return total} computeLoopControl (2147483647) } else { a &= 3 }

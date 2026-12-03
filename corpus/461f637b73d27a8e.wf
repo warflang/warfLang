@@ -1,0 +1,2 @@
+// Lines: 36.50% (1316/3605) Regions: 40.15%
+a = 5; b = 3; value = 0; if (true) { if (true) { value ^= b } } else { for (index = 0; index < 5; index += 1) { value *= 10 } }; function abs(x, y) { x += (y + 2); return ((x + 4) & (x &= y)) } abs(((0 - 0) / ~(value)), (b - (42 & b))); a

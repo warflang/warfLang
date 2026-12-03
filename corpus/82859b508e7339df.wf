@@ -1,0 +1,2 @@
+// Lines: 32.15% (1159/3605) Regions: 36.04%
+a = 5; b = 10; value = 0; function bar(x: int, y: int): int { x = (3 * 0); return ((x |= 3) | y) } bar(-1, 0); a += ((value |= a) - ~(255)); { value /= a }; ((0 - 3) * 42)

@@ -1,0 +1,2 @@
+// Lines: 13.78% (2945/21375) Regions: 23.74%
+a = 2; b = 4; value = 0; let n = true; if (false) { function baz(x, y) { x /= -2; return (5 + x) } baz(~(value), 7) } else { c = 0; while (c < 2) { a |= 2; c += 1 } }; if (((42 ^ 4) < value)) { if (!(false)) { b ^= a } }; ~(4)

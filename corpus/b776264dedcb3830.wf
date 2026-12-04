@@ -1,0 +1,2 @@
+// Lines: 37.64% (1357/3605) Regions: 40.93%
+{ { a = 2; b = 7; value = 0; if (((5 ^ 42) != b)) { value && true)) { a = 2; b = 4;} else {; value = 5;}; if (((5 ^ 42) != b)) { value |= + (value)}; let b = - 2; a /= 10; function compute (x: int, y: int): int { if (true) { y = 42} else { y = 42}; return x} compute ((5 ^ value), b); (a * (3 & 5)); let n = ~(42)} else { b *= ~10}; function baz (x, y) { y &= - 7; return 7} baz ((a = 3), (a * 5)) } }

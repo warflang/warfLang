@@ -1,0 +1,2 @@
+// Lines: 14.79% (3162/21375) Regions: 25.21%
+a = 2; b = 4; value = 0; function step(x: int, y: int): int { x -= (+5 & x); return ((0 - 7) | (x - 0)) } step((+(255) - a), (b + +(b))); c = 0; while (c < 4) { for (index = 0; index < 2; index += 1) { value ^= 2 }; c += 1 }; if (false) { b /= ~42 } else { function bar(x: int, y: int): int { x &= y; return 5 } bar(2, 1) }; if (!((0 < 255))) { for (index = 0; index < 3; index += 1) { value &= +42 } } else { value &= (7 / 42) }; ((+0 | b) - (5 + 255))

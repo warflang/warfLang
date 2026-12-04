@@ -1,0 +1,2 @@
+// Lines: 38.83% (1400/3605) Regions: 42.20%
+a = 5; b = 3; value = 0; if (((true || true) != (2 >= 255))) { let a = 5} else { if ((true != true)) { b ^= ~1}}; index = 0; while (index < 4) { value &= (value ^= + 5); index += 1}; value += ((5 * 7) / (b | value)); function step (x: int, y: int): int { if (false) { y += 0} else { y -= 10}; } else {; value = 5; }; if (((5 ^ 42) != b)) { value |= + (value)}; let b = - 2; a /= 10; function compute (x: int, y: int): int { if (true) { y = 42} else { y = 42}; return x} compute ((5 ^ value), b); (a * (3 & 5)); l

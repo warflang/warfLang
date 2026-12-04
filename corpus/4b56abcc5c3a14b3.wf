@@ -1,0 +1,2 @@
+// Lines: 27.10% (977/3605) Regions: 30.46%
+; a /= 10; function compute (x: int, y: int): int { if (true) { y = 42} else { y = 42}; return x} compute ((5 ^ value), b); (a * (3 & 5)); l; for (z = 0; z < 1; z += 1) { value |= value }

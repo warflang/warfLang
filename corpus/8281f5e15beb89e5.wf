@@ -1,0 +1,2 @@
+// Lines: 11.06% (2365/21375) Regions: 19.76%
+a = 0; b = 1; value = 0; function step(x, y) { return +(-255); return +((+255 | 5)) } step(~((7 + -255)), ((b - b) + 1)); -5

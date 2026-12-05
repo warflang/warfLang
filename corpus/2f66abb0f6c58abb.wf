@@ -1,0 +1,2 @@
+// Lines: 11.05% (2361/21375) Regions: 19.37%
+a = 0; b = 4; value = 0; index = 0; while (index < 4) { let n = ~3; index += 1 }; if (false) { c = 0; while (c < 5) { a |= 2; c += 1 } } else { index = 0; while (index < 1) { a = a; index += 1 } }; a

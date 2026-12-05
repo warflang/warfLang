@@ -1,0 +1,2 @@
+// Lines: 38.22% (1378/3605) Regions: 42.05%
+if (true) { if (((1 != 4) && true)) { a = 0; b = 3; value = 0; for (z = 0; z < 3; z += 1) { function max (x, y) { x += x; return x} max ((4 ^ 7), (- 5 - value))}; b = 3; value = 0; function max (x: int, y: int): int { y |= y; z &= 1) { a ^= 3}}; function max (x: int, y: int): int { y |= y; return (x / + 255)} max (((42 * 10) ^ b), value); index = 0; return 255} foo (255, 255); ^ index += 1}; - ((a + 4)); !1; a /= (+ 1 | 42); function inc(x: int): int { return x + 1 } inc(true) } else { { a *= a } }

@@ -1,0 +1,2 @@
+// Lines: 13.91% (2974/21375) Regions: 23.66%
+a = 0; b = 3; value = 0; for (z = 0; z < 3; z += 1) { function max(x, y) { x += x; return x } max((4 ^ 7), (-5 - value)) }; var value = 3; index = 0; while (index < 4) { a &= (2 / 1); index += 1 }; ~4

@@ -1,0 +1,2 @@
+// Lines: 37.64% (1357/3605) Regions: 41.71%
+a = 0; b = 3; value = 0; i = 0; while (i < 1) { let a = (false == false); i += 1 }; value = 255; c = +((10 / 3)); function compute(x, y) { if ((10 >= y)) { y ^= 10 }; return (0 | +(42)) } compute((2 ^ (2 - a)), (b = c)); a

@@ -1,0 +1,2 @@
+// Lines: 37.03% (1335/3605) Regions: 40.64%
+a = 2; b = 7; value = 0; if (((5 ^ 42) != b)) { value |= + (value)}; let b = - 2; a /= 10; function compute (x: int, y: int): int { if (true) { y = 42} else { y = 42}; return x} compute ((5 ^ value), b); (a * (3 & 5)); let n = ~(42) / 4 == 5 * (10 * (3 + 4) - 10)) && true

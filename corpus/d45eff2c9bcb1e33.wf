@@ -1,0 +1,2 @@
+// Lines: 13.57% (2900/21375) Regions: 23.42%
+a = 1; b = 4; value = 0; if (false) { if (false) { value ^= value } else { value /= 255 } } else { a ^= (a - value) }; index = 0; while (index < 3) { function compute(x: int, y: int): int { x ^= -2; return y } compute((255 - 255), (b - 255)); index += 1 }; 0

@@ -1,0 +1,2 @@
+// Lines: 35.67% (1286/3605) Regions: 39.56%
+a = 2; b = 3; value = 0; function abs(x: int, y: int): int { if ((0 >= -255)) { y *= y } else { x |= 2 }; return ~((y = +255)) } abs((0 + (10 | 5)), (a |= value)); { function max(x, y) { x += y; return (y | 5) } max((a & +2), 4) }; if ((false && !(true))) { a |= ~4 }; b |= ((a |= 3) * 5); (+7 & (a | value))

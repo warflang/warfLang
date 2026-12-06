@@ -1,0 +1,2 @@
+// Lines: 49.35% (1779/3605) Regions: 52.47%
+a = 0; b = 10; value = 0; z = (~(0) * (-255 - 4)); if (false) { function clamp(x, y) { y += 255; return (7 ^ y) } clamp((2 + 7), 255) } else { value = (4 / value) }; for (index = 0; index < 2; index += 1) { { b += 0 } }; 10

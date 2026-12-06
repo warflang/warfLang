@@ -1,0 +1,2 @@
+// Lines: 36.37% (1311/3605) Regions: 41.66%
+a = 1; b = 3; value = 0; if (((3 == value) != (true == true))) { value /= 0 } else { a |= (3 / 3) }; if (!((false != true))) { { value |= -1 } }; { { value = 10 } }; 7

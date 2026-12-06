@@ -1,0 +1,2 @@
+// Lines: 11.57% (2473/21375) Regions: 20.35%
+a = 1; b = 3; value = 0; if (false) { index = 0; while (index < 2) { a |= -1; index += 1 } } else { if ((7 != 3)) { b &= 42 } }; i = 0; while (i < 5) { value |= (7 * b); i += 1 }; ((0 - a) ^ +(42))

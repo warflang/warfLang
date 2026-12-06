@@ -1,0 +1,2 @@
+// Lines: 10.96% (2342/21375) Regions: 19.33%
+a = 2; b = 7; value = 0; if (((5 ^ 42) != b)) { value |= + (value)}; let b = - 2; a /= 10; value += (5 + 42)

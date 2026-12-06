@@ -1,0 +1,6 @@
+// Lines: 35.42% (1277/3605) Regions: 39.22%
+if (!(true)) { function foo(a, b, c) {
+  a + b - c
+}
+
+foo(2, 3, 4) } else { for (z = 0; z < 3; z += 1) { b |= 255 } }

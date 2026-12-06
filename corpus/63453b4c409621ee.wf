@@ -1,0 +1,2 @@
+// Lines: 7.14% (1526/21375) Regions: 13.65%
+a = 2; b = 1; value = 0; a -= 0; a *= value; 10

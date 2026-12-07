@@ -1,0 +1,2 @@
+// Lines: 29.18% (1052/3605) Regions: 32.62%
+a = 2; var x = 10; if (x > 5) {; x = add (x, 20);}; else {; x = 0;}; x; index = 0; while (index < 5) { value /= 2; index += 1}

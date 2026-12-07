@@ -1,0 +1,2 @@
+// Lines: 23.19% (836/3605) Regions: 26.31%
+; return a + b;}; var x = 10 b), value); if (x > 5) {; x = add else x, 20); /= 3), ~(10)); 1 / 0}} else { a ^= (a + a); b = 4; value =; i += 1) {; // Skip 2; if (i == 2) {; continue // inline comment after continue; }; acc += i // add current index; }; // Return final value; return acc; }; // Multi-line expressions and variable declarations; let start = 10 // starting offset;

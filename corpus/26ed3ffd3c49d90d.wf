@@ -1,0 +1,2 @@
+// Lines: 35.76% (1289/3605) Regions: 40.05%
+a = 0; b = 3; value = 0; function baz (x: int, y: int): & int { index = 0; while (index < 3) { x |= 42; index += 1}; return (y /= (y + 5))} baz ((b -= (1 & 4)) (y /= (y + 5))} baz ((b -= (1 & 4)), - ((value + + 42))); { function abs (x: int, y: int): int { y &= 3; return ~(x)} abs (value, (5 - 2))}; c = 0; while (c < 1) { for (z = 0; z < 5; function compute (x: int, y: int): int { x = + 255; return (7 | x)} compute (+ 4, 42)

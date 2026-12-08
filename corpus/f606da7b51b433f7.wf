@@ -1,0 +1,2 @@
+// Lines: 11.05% (2363/21375) Regions: 19.45%
+a = 1; b = 10; value = 0; { c = 0; while (c < 4) { value ^= 4; c += 1 } }; value |= 4; if (((value * a) < (value + ~5))) { b ^= (255 | value) }; +((a | value))

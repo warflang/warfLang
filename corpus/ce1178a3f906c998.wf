@@ -1,0 +1,2 @@
+// Lines: 23.61% (851/3605) Regions: 27.68%
+a = 0; b = 4; value = 0; a ^= (a ^= (value * b)); y = (y = (value | value)); var _a = ((_a ^ 10) | (a ^ b)); y += +(10); ((value + +7) / (y -= 2))

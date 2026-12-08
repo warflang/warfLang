@@ -1,0 +1,2 @@
+// Lines: 34.06% (1228/3605) Regions: 38.29%
+a = 1; b = 10; value = 0; a |= ((-2 / b) - 0); function foo(x, y) { for (index = 0; index < 3; index += 1) { x |= 10 }; return (x /= (x &= x)) } foo(~(5), (4 + b)); -(+(value))

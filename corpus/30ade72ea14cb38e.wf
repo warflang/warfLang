@@ -1,0 +1,2 @@
+// Lines: 28.27% (1019/3605) Regions: 30.90%
+if (!((10 >= +: int): int {; return { return a + b} var x = 10 if (x > 5) { x = add (x, 20)} false { x = 0} x; for (z = 0; z < 1; z += 1) { value = 2}; function max(x: int, y: int): int { y |= 10; return (2 ^ -10) } max(10, ~2)

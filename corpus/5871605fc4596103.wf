@@ -1,0 +1,2 @@
+// Lines: 31.29% (1128/3605) Regions: 34.47%
+if (((1 != 4) && true)) { a = 0; b = 3 value = 0, for (index = 0; index < 3; index + 1) { function baz (x: int, y: int): int { x = x; return a + ; }; continue // inline comment after continue; }; acc += i // add current index; }; // Return final value; return acc; }; // Multi-line expressions and variable declarations; let start = 10 // starting offs+e

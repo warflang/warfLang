@@ -1,0 +1,2 @@
+// Lines: 37.03% (1335/3605) Regions: 39.41%
+a = 1; b = 3; value = 0; for (index = 0; index < 3; index += 1) { index = 0; while (index < 1) { value /= a; index += 1 } }; c = 0; while (c < 5) { if (true) { a += 3 } else { value += b }; c += 1 }; if ((false == !(true))) { for (z = 0; z < 1; z += 1) { b /= 5 } } else { index = 0; while (index < 1) { b += 255; index += 1 } }; -(0)

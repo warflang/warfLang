@@ -1,0 +1,2 @@
+// Lines: 14.07% (3007/21375) Regions: 24.05%
+a = 0; b = 3; value = 0; for (index = 0; index < 3; index += 1) { function baz(x, y) { x -= y; return 1 } baz(7, (~3 / 10)) }; if (((+7 - a) > (a * -7))) { value /= b } else { value += a }; ~5

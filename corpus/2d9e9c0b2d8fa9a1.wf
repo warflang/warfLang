@@ -1,0 +1,2 @@
+// Lines: 39.06% (1408/3605) Regions: 42.54%
+if (((1 != 4) && true)) { a = 0; b = 3 value = 0, for (index = 0; index < 3; index += 1) { function baz (x: int, y: int): int { x = x; return a + b;}; var x = 10; = 2; b = 7; value = 0; if (((5 ^ 42) != b)) { value |= + (value)}; let b = - 2; a /= 10; function compute (x: int, y: int): int { if (true) { y = 42} else { y = 42}; return x} compute ((5 ^ value), b); (a * (3 & 5)); let n = ~(42); function abs (x: int, y: int): int { x *= 5; return (2 | 7)} abs (+ (b), ~(value))

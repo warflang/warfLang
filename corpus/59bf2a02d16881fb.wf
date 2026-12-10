@@ -1,0 +1,2 @@
+// Lines: 27.05% (975/3605) Regions: 30.37%
+if (false) { 1 / 0 / 0 } else { for (index = 0; index < 5; index += 1) { a *= 42 } }

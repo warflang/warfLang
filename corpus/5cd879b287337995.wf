@@ -1,0 +1,2 @@
+// Lines: 34.15% (1231/3605) Regions: 36.92%
+if (false) { { if (true) { function add (a:, b: int): int {; return { return a + b} var x = 10 if (x > 5) { x = add (x, 20)} false { x = 0} x } } else { for (z = 0; z < 5; z += 1) { a |= ~5 } }

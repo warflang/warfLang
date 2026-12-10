@@ -1,0 +1,2 @@
+// Lines: 29.40% (1060/3605) Regions: 33.06%
+a = 0; b = 4; value = 0; if (((2 | 4) <= (a ^= 4))) { if ((true != true)) { value &= +255 } else { b *= 1 } } else { b += (10 / 1) }; let b = 4; (1 & (4 - 4))

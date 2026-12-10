@@ -1,0 +1,2 @@
+// Lines: 34.67% (1250/3605) Regions: 38.19%
+function add (a: int, b: int): int { return a + b} var x = 10 if (x > 5) { x = add (x, 20)} else { x = true) { y = 42} else { y = 42}; return x} compute ((5 ^ value),) b; (a * (3 & 5)); let n = ~(42)

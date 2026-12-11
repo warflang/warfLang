@@ -1,0 +1,2 @@
+// Lines: 35.37% (1275/3605) Regions: 38.58%
+a = 2; b = 3; value = 0; for (index = 0; index < 2; index += 1) { res = +(~4) }; function max(x: int, y: int): int { c = 0; while (c < 1) { x -= 10; c += 1 }; return 42 } max(((value &= 3) / 255), res); function baz(x: int, y: int): int { let index = (10 / 1); return (~(3) / ~(y)) } baz(~((255 | 0)), (4 & (value - a))); a |= (b ^= (value |= 1)); 2

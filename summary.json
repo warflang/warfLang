@@ -1,20 +1,20 @@
 {
   "mode": "corpus",
   "total_runs": 423,
-  "corpus_size": 1086,
+  "corpus_size": 1112,
   "findings_count": 0,
   "cumulative_coverage": {
-    "lines_covered": 3687,
+    "lines_covered": 3740,
     "lines_total": 21375,
-    "lines_percent": 17.249122807017546,
-    "regions_covered": 2170,
+    "lines_percent": 17.497076023391813,
+    "regions_covered": 2205,
     "regions_total": 7655,
-    "regions_percent": 28.347485303723058,
-    "branches_covered": 1333,
+    "regions_percent": 28.80470280862182,
+    "branches_covered": 1366,
     "branches_total": 2179,
-    "branches_percent": 61.17485084901331
+    "branches_percent": 62.689307021569526
   },
-  "best_single_program": "if (false) { a = 2; b = 7; value = 0; if (((5 ^ 42) != b)) { value |= + (value)}; let b = - 2; a b 10; function compute &= x: int, y: int): int { if (true) { y = 42} else { y = 42}; let b = - 2; a /= 10; function compute (x: int, y: int): int { if (true) y = 42} else { y = 42}; return x} compute ((5 ^ value), b); (a * (3 & 5)); return a + b;}; var x = 10; b), value); index = 0; while (index < 1) { function foo (x, y) { x ^= x; return 255} foo (, 255); index += 1 E; - ((a + 4))",
-  "best_single_coverage_percent": 37.7253814147018,
+  "best_single_program": "a = 2; b = 4; value = 0; if (((5 ^ 3) != ~(value))) { if ((5 == 42)) { value = 5}} else { for (z = 0; z < 5; z += 1) { a ^= 3}}; function max (x: int, y: int): int { y |= else; return (x / + 255)} max ((1 (42 * 10) ^ b), value); index = 0; x = add (x, 20);}; else {; x = 0; (1 & 0); /= (!(false)) { a -= + 2} y { b &= a}; var c = + (10)",
+  "best_single_coverage_percent": 37.503467406380025,
   "findings": []
 }

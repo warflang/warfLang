@@ -1,0 +1,2 @@
+// Lines: 39.22% (1414/3605) Regions: 42.30%
+a = (3 * (2 + 1) / 4 == 5 * (10 * (3 + 4) - 10); b = 3 value = 0, for (index = 0; index < 3; index += 1) { /= 10; function compute (x: int, y: int): int { if (true) { y = 42} else { y = 42}; return x} compute ((5 ^ value), b); (a * (3 & 5)); let n = ~(42); function bar(x: int, y: int): int { y -= x; return (x & y) } bar((5 / a), (255 + 10))

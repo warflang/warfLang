@@ -1,0 +1,2 @@
+// Lines: 10.48% (2240/21375) Regions: 18.60%
+a = 2; b = 3; value = 0; if (!(!(true))) { value += 4 } else { let a = (a - b) }; +((1 | 5))

@@ -1,0 +1,2 @@
+// Lines: 25.30% (912/3605) Regions: 29.39%
+a = 1; b = 3; value = 0; b |= ((5 / value) * value); let y = ((value |= 3) < (1 * +1)); let index = ((value |= 255) & (value |= b)); -(a)

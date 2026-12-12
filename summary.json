@@ -1,18 +1,18 @@
 {
   "mode": "corpus",
   "total_runs": 423,
-  "corpus_size": 1112,
+  "corpus_size": 1135,
   "findings_count": 0,
   "cumulative_coverage": {
-    "lines_covered": 3740,
+    "lines_covered": 3761,
     "lines_total": 21375,
-    "lines_percent": 17.497076023391813,
-    "regions_covered": 2205,
+    "lines_percent": 17.5953216374269,
+    "regions_covered": 2207,
     "regions_total": 7655,
-    "regions_percent": 28.80470280862182,
-    "branches_covered": 1366,
+    "regions_percent": 28.830829523187457,
+    "branches_covered": 1360,
     "branches_total": 2179,
-    "branches_percent": 62.689307021569526
+    "branches_percent": 62.41395135383203
   },
   "best_single_program": "a = 2; b = 4; value = 0; if (((5 ^ 3) != ~(value))) { if ((5 == 42)) { value = 5}} else { for (z = 0; z < 5; z += 1) { a ^= 3}}; function max (x: int, y: int): int { y |= else; return (x / + 255)} max ((1 (42 * 10) ^ b), value); index = 0; x = add (x, 20);}; else {; x = 0; (1 & 0); /= (!(false)) { a -= + 2} y { b &= a}; var c = + (10)",
   "best_single_coverage_percent": 37.503467406380025,

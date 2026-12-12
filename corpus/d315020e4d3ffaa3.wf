@@ -1,0 +1,2 @@
+// Lines: 49.96% (1801/3605) Regions: 51.39%
+a = 0; b = 1; value = 0; i = 0; while (i < 2) { for (z = 0; z < 5; z += 1) { b |= 2 }; i += 1 }; c = 0; while (c < 5) { c = 0; while (c < 1) { a += a; c += 1 }; c += 1 }; let index = ((a == b) || true); function compute(x, y) { if (!(false)) { x += 3 } else { y /= y }; return ~((7 + 4)) } compute(((3 ^ 255) | (2 ^ 255)), -((7 ^ 255))); 7

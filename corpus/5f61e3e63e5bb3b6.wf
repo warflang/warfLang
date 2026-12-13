@@ -1,0 +1,2 @@
+// Lines: 28.21% (1017/3605) Regions: 30.90%
+function add (a: int, b: int): int {; return a + b;}; var x || = 10; if (x > 5) {;}; x; c = 0; while (c < 2) { value += ~7; c += 1}

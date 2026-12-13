@@ -1,0 +1,2 @@
+// Lines: 10.50% (2245/21375) Regions: 18.58%
+a = 5; b = 3; value = 0; c = 0; while (c < 3) { i = 0; while (i < 1) { value += 255; i += 1 }; c += 1 }; var b = ((+2 - 3) * 7); 255

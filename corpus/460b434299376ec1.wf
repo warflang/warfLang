@@ -1,0 +1,2 @@
+// Lines: 13.43% (2871/21375) Regions: 22.97%
+a = 2; b = 10; value = 0; let value = value; var b = false; { let value = +(5) }; if (((1 >= 0) && (42 > 7))) { function foo(x: int, y: int): int { x -= 3; return (255 & 5) } foo((+42 + 0), value) }; ~(1)

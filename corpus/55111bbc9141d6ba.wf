@@ -1,0 +1,3 @@
+// Lines: 28.43% (1025/3605) Regions: 31.44%
+{ if (((1 != 4) && true)) { a = 0; b = 3 value = 0, for (; // Skip 2; if (i == 2) {; continue // inline comment after continue; }; acc += i // add current index; }; // Return final value; return acc; }; // Multi-line expressions and variable declarations; let start = 10 // starting offset; var bonu
+; function bar (x: int, y: int): int { x ^= 2; return (2 - + 0)} bar ((b /= 42), (42 / value))

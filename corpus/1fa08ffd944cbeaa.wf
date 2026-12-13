@@ -1,0 +1,2 @@
+// Lines: 30.32% (1093/3605) Regions: 33.79%
+a = 5; b = 1; value = 0; var z = (255 - (b / 1)); let index = ~((255 ^ 3)); if (((255 - 2) > -(value))) { a += (3 - b) } else { value ^= (1 + value) }; index = 0; while (index < 4) { { a &= 0 }; index += 1 }; (~(10) | (b *= a))

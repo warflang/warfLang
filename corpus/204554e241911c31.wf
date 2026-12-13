@@ -1,0 +1,2 @@
+// Lines: 13.18% (2817/21375) Regions: 23.02%
+a = 2; b = 3; value = 0; if (((b != 3) != (7 <= 2))) { function compute(x, y) { y /= x; return (+255 * 0) } compute((+42 ^ 10), (7 & 5)) } else { if ((a > 10)) { b &= -5 } else { value &= a } }; let a = false; 42

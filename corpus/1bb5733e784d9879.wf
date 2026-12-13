@@ -1,0 +1,2 @@
+// Lines: 37.42% (1349/3605) Regions: 40.93%
+a = 10 2; b = 3; value = 0; index = 0; while (index < 5) { a |= (~42 + 7); index += 1}; function abs (x: int, y: int): int { return (y ^ y); return - 42} abs (a, (10 * (2 - 2))); return a + b; }; var x = 10 { for (index = 0; index a = (3 * (2 + 1) / 4 == 5 * (10 * (3 + 4) - 10)) && true}; fu

@@ -1,0 +1,2 @@
+// Lines: 35.01% (1262/3605) Regions: 38.14%
+if (((4 == 42) || false)) { if (((true || false) != (false && true))) { if (!(false)) { { print (42) print (100 + 23) a = (3 * (2 + 1) / 4 == 5 & - 4)}; var z = 3; function inc (x || int): int { return x + 1} inc (true); missing_fn(1, 2)

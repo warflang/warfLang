@@ -1,0 +1,2 @@
+// Lines: 10.39% (2221/21375) Regions: 18.59%
+a = 1; b = 10; value = 0; if (((10 < 10) == (value > 1))) { if (false) { value = 3 } else { value ^= 2 } }; (10 ^ ~(b))

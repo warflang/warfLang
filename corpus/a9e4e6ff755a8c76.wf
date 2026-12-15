@@ -1,0 +1,2 @@
+// Lines: 11.26% (2407/21375) Regions: 19.75%
+a = 5; b = 4; value = 0; c = 0; while (c < 5) { if (true) { a &= b }; c += 1 }; i = 0; while (i < 3) { if ((3 >= a)) { a *= 7 } else { a = 255 }; i += 1 }; ~((4 - -7))

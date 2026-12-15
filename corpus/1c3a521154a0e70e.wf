@@ -1,0 +1,2 @@
+// Lines: 36.09% (1301/3605) Regions: 39.90%
+a = 1; b = 1; value = 0; value = 3; function abs(x, y) { var res = 10; return 10 } abs(~1, (~(42) ^ b)); if (true) { if ((+1 != a)) { b |= 2 } else { b = 10 } } else { function max(x: int, y: int): int { y &= ~4; return ~(5) } max(b, (1 / 42)) }; (b *= -(a))

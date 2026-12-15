@@ -1,0 +1,2 @@
+// Lines: 46.88% (1690/3605) Regions: 50.12%
+a = 2; b = 7; value = 0; if (((5 ^ 42) != b)) { value |= + (value)}; let b = - 2; a /= 10; 1 / 0; function clamp (x, y) { x += y; return (x + y)} clamp (7, (value | value))

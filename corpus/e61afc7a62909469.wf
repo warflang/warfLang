@@ -1,0 +1,2 @@
+// Lines: 13.89% (2969/21375) Regions: 24.09%
+a = 5; b = 4; value = 0; if (((b > 4) == (true != false))) { function baz(x: int, y: int): int { x |= x; return -0 } baz(4, value) } else { if (!(false)) { value += 0 } else { a *= value } }; function bar(x: int, y: int): int { x |= (1 + y); return 5 } bar(value, ((5 / b) & (3 | 0))); (b - (4 + -3))

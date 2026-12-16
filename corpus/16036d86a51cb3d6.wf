@@ -1,0 +1,2 @@
+// Lines: 29.32% (1057/3605) Regions: 32.22%
+function add(a: int, b: int): int {; return a + b; }; var x = 10; if (x > 5) {; index += 1E; - ((a + 4))

@@ -1,0 +1,2 @@
+// Lines: 48.54% (1750/3605) Regions: 51.10%
+a = 5; b = 3; value = 0; b /= +(0); c = 0; while (c < 2) { for (index = 0; index < 4; index += 1) { value = 2 }; c += 1 }; function bar(x: int, y: int): int { if ((10 >= ~1)) { y &= 7 }; return +(~10) } bar(-7, b); value

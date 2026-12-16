@@ -1,0 +1,2 @@
+// Lines: 11.01% (2353/21375) Regions: 19.45%
+a = 1; b = 3; value = 0; a |= +(~10); if ((!(false) || true)) { if (true) { b &= -4 } else { a -= 10 } }; ((a + +7) ^ (4 ^ 5))

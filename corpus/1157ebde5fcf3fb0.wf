@@ -1,0 +1,2 @@
+// Lines: 13.94% (2980/21375) Regions: 23.76%
+a = 0; b = 3; value = 0; function abs(x, y) { for (z = 0; z < 4; z += 1) { x -= -3 }; return (y & +(2)) } abs((-(value) ^ 10), 255); for (z = 0; z < 4; z += 1) { value = (3 * 2) }; let res = 7; i = 0; while (i < 5) { value = (5 + 255); i += 1 }; 3

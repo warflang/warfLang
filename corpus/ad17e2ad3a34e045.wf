@@ -1,0 +1,2 @@
+// Lines: 25.52% (920/3605) Regions: 29.29%
+if (false) { a = 2; b = 4; res = a = (3 * (2 + 1) / 4 == 5 * (10 * (3 + 4) - 10)) && true} else { if ((true && false)) { value ^= 5} else { a &= a}}

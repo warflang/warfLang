@@ -1,0 +1,2 @@
+// Lines: 38.09% (1373/3605) Regions: 41.17%
+a = 0; b = 4; value = 0; var x = false; if (true) { for (z = 0; z < 5; z += 1) { value /= value } }; 3

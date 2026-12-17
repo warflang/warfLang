@@ -1,0 +1,2 @@
+// Lines: 25.24% (910/3605) Regions: 28.70%
+a = 1; b = 3; value = 0; if (((b |= 7) <= (0 + 4))) { value += +(a) } else { _a = (value <= ~3) }; if ((a > 7)) { for (index = 0; index < 1; index += 1) { b -= 42 } }; if (!((b != -0))) { { a *= 7 } }; +(255)

@@ -1,0 +1,2 @@
+// Lines: 11.98% (2561/21375) Regions: 20.82%
+a = 1; b = 1; value = 0; value ^= -((a + 2)); for (z = 0; z < 4; z += 1) { value = (0 & +2) }; index = 0; while (index < 4) { if ((2 < b)) { value -= +3 } else { a -= b }; index += 1 }; for (z = 0; z < 4; z += 1) { { b *= 42 } }; ((2 ^ 3) * (0 & 3))

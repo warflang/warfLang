@@ -1,0 +1,2 @@
+// Lines: 10.81% (2310/21375) Regions: 18.86%
+a = 0; b = 1; value = 0; let b = !((b < ~7)); a ^= 42; for (index = 0; index < 5; index += 1) { y = ~3 }; 1

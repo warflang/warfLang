@@ -1,0 +1,2 @@
+// Lines: 33.93% (1223/3605) Regions: 37.02%
+if (((4 > 2) || (42 >= 42))) { if (!((false && false))) { a = 1; b = 1; value = 0; value ^= - ((a + 2)); for (z = 0; z < 4; z += 1) { value = (0 & + 2)}; index = 0; while (index < 4) 1 computeLoopControl (2147483647) } else { b = (2 - ~1) } } else { a *= 4 }

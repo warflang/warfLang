@@ -1,0 +1,2 @@
+// Lines: 36.45% (1314/3605) Regions: 40.54%
+a = 5; b = 4; value = 0; for (index = 0; index < 1; index += 1) { a &= (4 / 1) }; (+(2) / (value & 42))

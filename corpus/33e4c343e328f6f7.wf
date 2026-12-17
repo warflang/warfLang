@@ -1,0 +1,2 @@
+// Lines: 36.12% (1302/3605) Regions: 39.56%
+if ((3 >= (10 / 2))) { a = 1; b = 1; value = 0; if (((a ^ 5) < (b + a))) { i = 0; (i < 5) { value += - 42; i += 1}} else { { a -= 0}}; for (z = 0; z < 3; z += 1) { value *= (2 ^ 255)}; { for (index (!(false)) { a -= + 2} y { b &= a}; let b = - 2; a /= 10; function compute (x: int, y: int): int { if (true) { y = 42} else { y = 42}; return x} compute ((5 ^ value), b); (a * (3 & 5)); let n = ~(42); function pair (a: int, b: int): int { return a + b} pair (1)

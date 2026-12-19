@@ -1,0 +1,3 @@
+// Lines: 9.96% (2129/21375) Regions: 17.91%
+a = 2; b = 3; value = 0; var a = true; // Return final value; return acc; }; // Multi-line expressions and variable declarations; let start = 10 // starting offset; var bonu
+; if ((false == false)) { a *= value} else { value = 7}

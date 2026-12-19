@@ -1,0 +1,2 @@
+// Lines: 26.69% (962/3605) Regions: 30.51%
+a = 2; b = 7; qvalue = 0; iif (((5 ^ 42) != b)) { value |= + (value)};}; else {; x = 0;}; x; a -= ~(42)

@@ -1,0 +1,2 @@
+// Lines: 25.88% (933/3605) Regions: 29.44%
+a = 2; b = 4; value = 0; value -= ((b &= b) / value); if (((5 + 0) > +(value))) { var res = (2 >= 5) } else { { value -= ~4 } }; value ^= 42; let b = ((1 ^ 5) | (7 + +0)); ~0

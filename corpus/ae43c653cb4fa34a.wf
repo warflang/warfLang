@@ -1,0 +1,2 @@
+// Lines: 8.36% (1786/21375) Regions: 15.41%
+a = 2; b = 3; value = 0; var a = true; (~(10) | +(value))

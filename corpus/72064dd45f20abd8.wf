@@ -1,0 +1,2 @@
+// Lines: 11.69% (2498/21375) Regions: 20.40%
+a = 0; b = 10; value = 0; for (index = 0; index < 5; index += 1) { if (false) { value += value } }; if (!(true)) { if (false) { a -= 7 } } else { { value = +5 } }; let res = 1; +((a * 4))

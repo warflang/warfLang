@@ -1,0 +1,2 @@
+// Lines: 13.47% (2879/21375) Regions: 23.24%
+a = 0; b = 1; value = 0; if (true) { for (z = 0; z < 5; z += 1) { b -= ~4 } } else { function step(x: int, y: int): int { y -= y; return 10 } step((b * 3), 42) }; (10 ^ value)

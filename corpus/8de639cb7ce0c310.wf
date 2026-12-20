@@ -1,0 +1,2 @@
+// Lines: 26.30% (948/3605) Regions: 30.46%
+a = 2; b = 7; value = 0; if (((5 ^ 42) != b)) { value (b / 1)); // but a brace-delimited block is buffered across lines as a single statement.; value += (10 + 42)

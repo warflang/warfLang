@@ -1,0 +1,2 @@
+// Lines: 11.50% (2458/21375) Regions: 20.14%
+a = 1; b = 4; value = 0; if (true) { if (true) { value &= b } } else { for (z = 0; z < 4; z += 1) { value &= value } }; i = 0; while (i < 5) { value ^= (2 & +7); i += 1 }; index = 42; b

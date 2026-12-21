@@ -1,0 +1,2 @@
+// Lines: 32.73% (1180/3605) Regions: 35.94%
+function fact (n: int): int { if (n <= 1) { return 1} return n * fact (n - 1)} fact (= 0; index < 4;;) { a = (3 * (2 + 1) / 4 0} res = 0 1}; * n = (7 & + 42) function compute (x: int; z += 1 | { a = b}; k b /= (; value = 0; function; function compute (x: int, y: int): int { y -= 255; return (3 + 255)} compute (b, (a += 7))

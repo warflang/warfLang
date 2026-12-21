@@ -1,0 +1,2 @@
+// Lines: 35.06% (1264/3605) Regions: 38.48%
+a = 1; b = 10; value = 0; c = 0; while (c < 3) { let b = 0; c += 1 }; { for (index = 0; index < 4; index += 1) { b &= b } }; function clamp(x, y) { b = 5; return 0 } clamp((b &= (0 | a)), 2); y = 2; ((10 - 1) - (a ^ 3))

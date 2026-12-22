@@ -1,0 +1,2 @@
+// Lines: 8.65% (1848/21375) Regions: 15.92%
+a = 0; b = 3; value = 0; c = (false || (b == a)); 7

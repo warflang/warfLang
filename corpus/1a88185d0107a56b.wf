@@ -1,0 +1,2 @@
+// Lines: 21.33% (769/3605) Regions: 25.18%
+a = 0; b = 3; value = 0; let c = 1; value = true; a &= (b |= (a = 5)); value

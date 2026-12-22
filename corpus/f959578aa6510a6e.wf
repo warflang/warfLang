@@ -1,0 +1,2 @@
+// Lines: 10.81% (2310/21375) Regions: 18.99%
+a = 5; b = 3; value = 0; let _a = -5; if (true) { if (!(true)) { a -= 2 } else { a ^= ~7 } } else { var n = value }; (~(+255) & (a ^ b))

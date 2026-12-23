@@ -1,0 +1,2 @@
+// Lines: 12.15% (2596/21375) Regions: 20.99%
+a = 0; b = 1; value = 0; a -= b; a &= ((~5 * 255) ^ (255 & value)); if ((!(false) && (a != 255))) { for (z = 0; z < 3; z += 1) { b += a } } else { b = false }; for (z = 0; z < 1; z += 1) { if (true) { b -= 42 } }; -((2 | b))

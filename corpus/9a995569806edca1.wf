@@ -1,0 +1,2 @@
+// Lines: 32.82% (1183/3605) Regions: 35.65%
+a = 5; b = 1; value = 0; { if (true) { a &= 2 } else { b /= 255 } }; let b = ((3 * ~255) ^ (value /= 3)); if ((!(false) != true)) { if (!(true)) { value ^= value } else { a += a } } else { c = 0; while (c < 4) { value &= ~5; c += 1 } }; for (index = 0; index < 2; index += 1) { if ((true || false)) { a -= a } }; (~(5) - (value ^ 0))

@@ -1,0 +1,2 @@
+// Lines: 24.55% (885/3605) Regions: 27.92%
+a = 2; b = 4; value =; i += 1 for {; for (z = 0; z < 4; z += 1) { var n = true}; if (true) { let value = - 42} else { var b = (+ 3 | 3)}; a}

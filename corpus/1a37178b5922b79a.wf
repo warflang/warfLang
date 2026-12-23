@@ -1,0 +1,2 @@
+// Lines: 31.96% (1152/3605) Regions: 35.99%
+a = 2; b = 4; value = 0; var n = -10; b /= ((n * value) & (b - b)); n -= -7; +((b * a))

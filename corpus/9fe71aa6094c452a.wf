@@ -1,0 +1,2 @@
+// Lines: 34.81% (1255/3605) Regions: 38.48%
+function add (a: int, b: int): int {; return a + b;}; var x = 10; if (x > 5) {; x = add (x, 20);}; else {; x = 0; z += 1) { a = b}; b /= (0 & 1); function baz (x, y) { y *= x; return + (~10)} baz ((a /= 3), ~(10)); 1 / 0; if ((value < value)) { b *= value} else { b *= 2}

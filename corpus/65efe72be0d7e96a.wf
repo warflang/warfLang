@@ -1,0 +1,2 @@
+// Lines: 28.77% (1037/3605) Regions: 32.37%
+a = 2; b = 1; value = 0; a /= ~(b); index = value; if (((10 | b) < (b ^= 42))) { b *= (value / ~10) } else { var value = ~(a) }; if (false) { let y = (a |= a) } else { if ((true != false)) { value |= 3 } else { a ^= 1 } }; index

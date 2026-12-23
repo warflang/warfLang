@@ -1,0 +1,2 @@
+// Lines: 28.29% (1020/3605) Regions: 31.69%
+a = 2; let b = - 2; a /= 10; fUunction compute (x: int, y: int): int { if (true) { y = 42} else { y = 42}; return x} compute ((5 ^ value), b); (a * (3 & 5)); let n = ~(42); b += (- 4 | a)

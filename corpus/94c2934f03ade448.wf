@@ -1,0 +1,2 @@
+// Lines: 26.93% (971/3605) Regions: 30.22%
+a = (3 * (2 + 1) value = 0; if ((!(true) || false)) {~ if ((true == false)) { a /= ~255}} else { value = (+ 0 + 1)}; ((0  255) & a)

@@ -1,0 +1,2 @@
+// Lines: 34.45% (1242/3605) Regions: 38.83%
+a = 1; b = 3; value = 0; function max(x: int, y: int): int { x = (y |= 0); return (y = y) } max((0 - -7), ((~42 * 255) + 42)); if (((1 + a) > 3)) { if ((42 < 5)) { a |= a } else { value *= 3 } } else { function max(x, y) { y &= y; return (x ^ +10) } max(7, (4 & 5)) }; index = 255; 2

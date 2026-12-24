@@ -1,0 +1,2 @@
+// Lines: 27.41% (988/3605) Regions: 30.81%
+if (!((true != true))) { 4 ? 2 x = x; return 255} foo (, 255); index += 1 E; - ((a 2; b = 4; value =; i += 1) {; // Skip 2; if (i == 2) {; continue // inline comment after continue; }; acc += i // add current index; }; // Return final value; return acc; }; // Multi-line expressions and variable declarations; let start = 10 // starting offset; var bonu } else { var x = (+255 >= 42) }; for (z = 0; z < 5; z += 1) { b |= 7 }

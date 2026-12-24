@@ -1,0 +1,2 @@
+// Lines: 28.02% (1010/3605) Regions: 32.08%
+a = 5; b = 4; value = 0; c = 0; while (c < 2) { if ((a <= 4)) { a ^= +255 }; c += 1 }; value &= (b ^= 7); value |= ((a / ~0) ^ 10); (value / (-7 | b))

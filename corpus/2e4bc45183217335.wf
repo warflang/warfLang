@@ -1,0 +1,2 @@
+// Lines: 30.79% (1110/3605) Regions: 35.35%
+a = 2; b = 10; value = 0; { function abs(x, y) { y *= 4; return (y + ~3) } abs((value * 3), (+3 + 10)) }; ((a = +4) * 7)

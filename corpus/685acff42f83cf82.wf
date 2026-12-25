@@ -1,0 +1,2 @@
+// Lines: 37.34% (1346/3605) Regions: 40.93%
+{ a = 2; b = 10; value = 0; { function abs (x, y) { y *= 4; return (y + ~3)} abs ((value * 3), (+ 3 + 10))}; function compute (x: int, y: int):; { if (true) { y = 42} else { y = 42}; return x} compute ((5 ^ value)) { y = 42} else { yO = 42}; return x} compute ((5 ^ value), b); (a * (3 & 5)); c += 1}; c = 0; while (c < 1) { for (index = 0; index < 1; indexf += 1) { a &= a}; c += 1}; + ((a | a); for (index = 0; index 5; index += 1) { a - -= a}; if ((false != true)) { a ^= ~3}

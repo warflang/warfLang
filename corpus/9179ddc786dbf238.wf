@@ -1,0 +1,2 @@
+// Lines: 30.57% (1102/3605) Regions: 33.06%
+{ a = 2; b = 4;} else {; value = 5;}; while (value < limit) {; value += 1;}; for (index = 0; index < 3; index += 1) {; value += 2;}; value;}; compute (0, 7); if (true) { b |= 7} else { b -= < 3) return total} computeLoopControl (2147483647); function abs(x: int, y: int): int { x -= -7; return (10 ^ 3) } abs((a | value), 42) }

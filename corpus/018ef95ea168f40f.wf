@@ -1,0 +1,2 @@
+// Lines: 13.60% (2907/21375) Regions: 23.31%
+a = 1; b = 10; value = 0; for (z = 0; z < 4; z += 1) { let n = a}; let a = + (- (2)); value -= (b / (42 | ~5)); var index = ~(42); 7; function abs (x, y) { x += x; return + (255)} abs (~(5), (7 / + 7))

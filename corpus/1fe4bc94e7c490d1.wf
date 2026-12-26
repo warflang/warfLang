@@ -1,0 +1,2 @@
+// Lines: 38.45% (1386/3605) Regions: 42.35%
+a = 1; b = 1; value = 0; function compute(x, y) { if ((y >= x)) { x *= -4 }; return ((y | 0) - (7 + 3)) } compute(+(255), (1 / (a = 7))); for (z = 0; z < 5; z += 1) { index = 0; while (index < 3) { b ^= 255; index += 1 } }; b &= 3; ~2

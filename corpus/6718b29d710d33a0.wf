@@ -1,0 +1,2 @@
+// Lines: 8.80% (1880/21375) Regions: 15.87%
+if (!(false)) { a = 1; }; // Multi-line expressions and variable declarations; let start = 10 // starting offset; var bonu

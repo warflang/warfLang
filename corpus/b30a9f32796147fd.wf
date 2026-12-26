@@ -1,0 +1,2 @@
+// Lines: 36.56% (1318/3605) Regions: 39.56%
+a = 1; b = 3; value = 0; let n = ((255 * value) & 1); i = 0; while (i < 1) { var n = (255 != 2); i += 1}; n _a = (7 & + 42); value = 0; let B = ((255 * value) & 1); i = 0; while (i < 1) { var n = (255 != 2); i += 1}; n = (7 & + 42); index = 0; return a + b; b /= (0 & 1); function baz (x, y) { y *= x; return + (~10)} baz ((a /= 3), ~(10)); 1 / 0} else { let c = (b & a)}; for (z = 0; z < 5; z += 1) { a ^= + 42}

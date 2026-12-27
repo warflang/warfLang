@@ -1,0 +1,2 @@
+// Lines: 37.50% (1352/3605) Regions: 41.03%
+a = 1; b = 3; value = 0; let n = ((255 * value) & 1); i = 0; while (i < 1) { var n = (255 != 2); i += 1 }; n = (7 & +42); index = 0; while (index < 1) { i = 0; while (i < 3) { b *= 3; i += 1 }; value = 0; for (z = 0; z < 4; z += 1) { let n = a}; let a = + (- (2)); value -= (b / (42 | ~5)); var index = ~(42); 7; function abs (x, y) { x += x; return + (255)} abs (~(5), (7 / + 7)); value |= -2

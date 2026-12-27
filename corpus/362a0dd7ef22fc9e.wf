@@ -1,0 +1,2 @@
+// Lines: 13.86% (2963/21375) Regions: 23.76%
+a = 5; b = 1; value = 0; a = +(1); index = 0; while (index < 2) { if ((true && true)) { b ^= +0 } else { value -= 42 }; index += 1 }; { function compute(x: int, y: int): int { y -= y; return (4 * 2) } compute((a & 42), (b - b)) }; 10

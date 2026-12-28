@@ -1,0 +1,2 @@
+// Lines: 8.58% (1835/21375) Regions: 15.96%
+if (((5 + 3) < 5)) { function gadd (a: int, b: int): int {; return a + b; }; }; // Return

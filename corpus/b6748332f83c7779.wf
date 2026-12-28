@@ -1,0 +1,2 @@
+// Lines: 37.39% (1348/3605) Regions: 41.03%
+function gadd (a: int, b: int): int {; return a + b; }; var x = 10; if (x > 5) {; x = add (x, 20); }; if (x > 5) {; x = add (x, 20); }; return 255} foo (, 255); var y = 5; c = 0; while (c < 5) { function abs (x: int, y: int): int { y -= x; return x} abs (y, (10 | 7)); c += 1}; 42; if (false) { value |= + 4} else { value |= 3}

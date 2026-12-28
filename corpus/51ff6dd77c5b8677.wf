@@ -1,0 +1,2 @@
+// Lines: 31.40% (1132/3605) Regions: 34.62%
+a = 2; b = 1; value = 0; for (index = 0; index < 4; index += 1) { b /= (b *= 2) }; if ((0 != (0 | ~255))) { let value = (255 * +2) } else { if ((true || false)) { a ^= 42 } }; var n = (value *= 3); (b += a)

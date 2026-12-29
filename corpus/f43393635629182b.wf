@@ -1,0 +1,2 @@
+// Lines: 11.49% (2456/21375) Regions: 20.25%
+a = 1; b = 3; value = 0; res = 42; var b = ((5 & -1) & (res | 1)); function compute(x: int, y: int): int { value = x; return 3 } compute(((res | res) | -(0)), 42); res ^= a; a

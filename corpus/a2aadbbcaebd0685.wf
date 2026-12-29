@@ -1,0 +1,2 @@
+// Lines: 23.38% (843/3605) Regions: 26.75%
+a = (3 * (2 + 1) / 4 == function add (a: int, b: int): int { return a + b} var x = 10 iTf (x > 5) { x = add (x, 20)} else { x = 0} x

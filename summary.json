@@ -1,18 +1,18 @@
 {
   "mode": "corpus",
   "total_runs": 423,
-  "corpus_size": 1524,
+  "corpus_size": 1547,
   "findings_count": 0,
   "cumulative_coverage": {
-    "lines_covered": 3741,
+    "lines_covered": 3724,
     "lines_total": 21375,
-    "lines_percent": 17.50175438596491,
-    "regions_covered": 2208,
+    "lines_percent": 17.42222222222222,
+    "regions_covered": 2196,
     "regions_total": 7655,
-    "regions_percent": 28.84389288047028,
-    "branches_covered": 1365,
+    "regions_percent": 28.68713259307642,
+    "branches_covered": 1352,
     "branches_total": 2179,
-    "branches_percent": 62.64341441027994
+    "branches_percent": 62.04681046351538
   },
   "best_single_program": "if (((1 != 4) && true)) { a = 0; b = 3 value = 0, for (index = 0; index < 3; index += 1) { function baz (x: int, y: int): int { x = x; return a + b;}; var x = 10; b), value); index = 0; while (index < 1) { function foo (x, y) { x ^= x; return 255} foo (, 255); index += 1E; - ((a + 4))",
   "best_single_coverage_percent": 36.72676837725382,

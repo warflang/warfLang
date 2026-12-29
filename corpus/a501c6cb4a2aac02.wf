@@ -1,0 +1,2 @@
+// Lines: 19.58% (706/3605) Regions: 23.28%
+{ a = 2; b = 4; value =; i += 1) {; // Skip 2; if (i == 2) {; continue // inline comment after continue; }; acc += i // add current index; }; // Return final value; z += 1) { a = b}; b /= (0 & 1); function baz (x, y) { y *= x; return + (~10)} baz ((a /= 3), ~= add (x, 20)} else { x = 0} x; var a = 4; { a *= 5} }

@@ -1,0 +1,2 @@
+// Lines: 29.40% (1060/3605) Regions: 32.76%
+a = 0; b = 3; value = 0; if (((a ^= 10) >= ~3)) { if (!(true)) { value -= 1 } else { a &= 255 } } else { if (true) { a *= 4 } }; function clamp(x: int, y: int): int { for (index = 0; index < 2; index += 1) { x ^= y }; return (0 & 3) } clamp(7, (value - ~(5))); (5 & (-2 ^ value))

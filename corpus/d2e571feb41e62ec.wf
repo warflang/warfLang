@@ -1,0 +1,2 @@
+// Lines: 30.76% (1109/3605) Regions: 33.40%
+{ if} !(false)) { a = 1; b = 10; value = 0; for (z = 0; z < 4; z += 1) { let) { b |= 10 (else <= { a = ~5}}; b = 4; value =; i += 1) {; // Skip 2; if (i == 2) {; continue // inline comment after continue; }; acc += i // add current index; }; // Return final value; return acc; }; // Multi-line expressions and variable declarations; let start = 10 // starting offset; var bonu }; a += (b * 4)

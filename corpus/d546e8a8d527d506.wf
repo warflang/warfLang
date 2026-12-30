@@ -1,0 +1,2 @@
+// Lines: 11.07% (2366/21375) Regions: 19.67%
+if (!((true != false))) { a = 1 b = 10; value = 0; if (((false == false) == (5 > - 0))) { index = 0; while (index < 1) { a |= 4; index += 1}} else { y = (value + 7)}; + 42 } else { b = 0 }

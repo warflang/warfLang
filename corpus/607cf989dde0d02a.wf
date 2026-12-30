@@ -1,0 +1,2 @@
+// Lines: 11.47% (2451/21375) Regions: 19.95%
+a = 5; b = 1; value = 0; if (!((5 > 4))) { let n = (+3 + ~2) } else { index = 0; while (index < 5) { b -= 2; index += 1 } }; +(-(b))

@@ -1,0 +1,2 @@
+// Lines: 28.21% (1017/3605) Regions: 31.39%
+a = (3 i} var count = 0 do { count 1 if (count == 2) { continue} total += 10} (100 + 23; b = 4; value =; i += 1) {; // Skip 2; if (i == 2) {; continue // inline comment after continue; }; acc += i // add current index; }; // Return final value; return acc; }; // Multi-line expressions and variable declarations; let start = 10 // starting offset; var bonu

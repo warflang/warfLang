@@ -1,0 +1,2 @@
+// Lines: 27.99% (1009/3605) Regions: 31.69%
+a = 1; b = 1; value = 0; b *= ((+5 * 255) ^ value); { if ((10 <= 2)) { value -= 1 } }; x = ((true != false) || (true == true)); (b -= (value | x))

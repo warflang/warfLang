@@ -1,0 +1,2 @@
+// Lines: 24.27% (875/3605) Regions: 27.82%
+if (!((true != false))) { a = 1 b = 10; value = 0; if br

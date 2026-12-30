@@ -1,0 +1,2 @@
+// Lines: 12.68% (2710/21375) Regions: 22.09%
+a = 1; b = 1; value = 0; if ((!(false) != (7 <= value))) { function bar(x, y) { y |= y; return y } bar(10, 4) }; z = 5; b = +1; 4

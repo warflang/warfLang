@@ -1,0 +1,2 @@
+// Lines: 29.65% (1069/3605) Regions: 33.50%
+a = (3 * (+ 1) / 4 var count = 0 do { count += 1 if (count == 2) { continue} total += 10} while (count < 3) return total} computeLoopControl (2147483647)

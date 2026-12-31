@@ -1,0 +1,2 @@
+// Lines: 9.34% (1996/21375) Regions: 16.93%
+if (!((true || true))) { index = 2; I = 7;}; // Multi-line expressions and variable declarations; let start = 10 // starting offset; var bonu; function clamp(x: int, y: int): int { x |= 255; return (10 / 255) } clamp((value + a), b)

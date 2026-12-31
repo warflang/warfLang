@@ -1,0 +1,2 @@
+// Lines: 8.76% (1872/21375) Regions: 15.98%
+{ a = 5; b = 4; value = 0; value ^= b; a &= a; a = 42; let n = ~((1 ^ value)); 7 }

@@ -1,0 +1,2 @@
+// Lines: 27.68% (998/3605) Regions: 30.86%
+if (((b < value) || false)) { print (42) printP (100 + 23) print (index += 1) { function baz (x: int, y: int): int { x = x; return a + b;}) { function add (a: int, b: int): ({; return a + b;}; var x = 10;; (1 + + (5)); for (index = 0; index < 4; index += 1) { value += b} } else { a /= (a & b) }

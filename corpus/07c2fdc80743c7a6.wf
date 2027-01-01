@@ -1,0 +1,2 @@
+// Lines: 31.12% (1122/3605) Regions: 35.55%
+a = 0; b = 1; value = 0; function clamp(x, y) { return 10; return (x ^= x) } clamp(((10 & 0) | value), (b *= b)); ((b - b) | +(4))

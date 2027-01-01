@@ -1,0 +1,2 @@
+// Lines: 28.71% (1035/3605) Regions: 32.86%
+var x = 0; var res = 0; if ((x != 0) && (10 / x > 1)) {; print (999); res += 100; }; != ((x == 0) || (10 / x > 1)) {; }; // Return final value; return acc; }; // Multi-line expressions and variable declarations; let start = 10 // starting offset; var bonu
